@@ -1,0 +1,31 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# RAG & LLM
+google-generativeai==0.3.2
+langchain==0.1.4
+langchain-google-genai==0.0.6
+langchain-community==0.0.16
+
+# Vector DB
+faiss-cpu==1.9.0
+numpy==1.26.3
+
+# Document Processing
+pypdf==3.17.4
+python-multipart==0.0.6
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+python-json-logger==2.0.7
+
+# CORS
+fastapi-cors==0.0.6
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+requests==2.31.0

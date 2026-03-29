@@ -1,0 +1,79 @@
+Cybersecurity Best Practices for Small Businesses
+
+Introduction
+Small businesses are increasingly targeted by cyber attacks. This guide provides essential cybersecurity practices.
+
+Password Security
+- Use strong passwords with at least 12 characters
+- Include uppercase, lowercase, numbers, and special characters
+- Never reuse passwords across different accounts
+- Implement multi-factor authentication (MFA) wherever possible
+- Use a password manager to store credentials securely
+
+Phishing Protection
+Phishing is one of the most common attack vectors. Train employees to:
+- Verify sender email addresses carefully
+- Never click suspicious links
+- Check for spelling and grammar errors in emails
+- Verify requests for sensitive information through alternate channels
+- Report suspicious emails to IT immediately
+
+Network Security
+- Use a firewall to protect your network perimeter
+- Implement WPA3 encryption for WiFi networks
+- Segment your network to isolate critical systems
+- Use VPN for remote access
+- Regularly update router firmware
+
+Data Backup
+Follow the 3-2-1 backup rule:
+- 3 copies of your data
+- 2 different storage types
+- 1 offsite backup
+- Test backup restoration regularly
+- Encrypt backup data
+
+Software Updates
+- Enable automatic updates when possible
+- Patch systems within 48 hours of critical updates
+- Maintain an inventory of all software and versions
+- Remove unused or outdated software
+
+Employee Training
+- Conduct security awareness training quarterly
+- Test employees with simulated phishing campaigns
+- Create clear security policies
+- Establish incident response procedures
+
+Access Control
+- Implement principle of least privilege
+- Review user access rights quarterly
+- Disable accounts for departed employees immediately
+- Use role-based access control (RBAC)
+
+Incident Response
+Have a plan that includes:
+- Identification procedures
+- Containment strategies
+- Communication protocols
+- Recovery steps
+- Post-incident analysis
+
+Mobile Device Security
+- Require device encryption
+- Enable remote wipe capabilities
+- Use mobile device management (MDM) solutions
+- Enforce screen lock policies
+
+Cloud Security
+- Use reputable cloud providers
+- Enable encryption at rest and in transit
+- Implement strong authentication
+- Regular security audits
+- Understand shared responsibility model
+
+Vendor Management
+- Assess third-party security practices
+- Include security requirements in contracts
+- Limit vendor access to necessary systems only
+- Regular vendor security reviews
